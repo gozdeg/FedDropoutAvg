@@ -1,0 +1,16 @@
+# Extra packages needed to run the OpenFL Workflow Interface tutorials
+# Mirrors the upstream OpenFL list and adds the PyTorch stack used in this notebook
+chardet
+charset-normalizer
+dill==0.3.6
+matplotlib>=2.0.0
+metaflow==2.7.15
+nbdev==2.3.37
+nbformat==5.10.4
+ray==2.43.0
+tabulate==0.9.0
+numpy>=1.23
+# PyTorch stack for the FedDropoutAvg example
+# Replace the versions below if you need GPU-specific builds
+torch==2.4.1
+torchvision==0.19.1
